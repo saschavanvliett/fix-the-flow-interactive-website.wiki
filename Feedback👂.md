@@ -1,5 +1,6 @@
 # Feedback vorige sprint
 
+<details><summary>Hier zie je de feedback gegeven is in sprint 4 toen ik nog in een groep samenwerkte.</summary>
 ## Wat is er besproken tijdens deze sprint review?
 Net zoals sprint 2 en 3 is er een sprint review opgezet om even een momentje van reflectie te krijgen. Wij als studenten zijn natuurlijk nog geen professials op het gebied van frontend en design. Alle feedback die we krijgen kunnen wij weer integreren in onze website of het biedt als een reflectie op onszelf as beginnende frontenders. Tijdens deze sprint review zijn er verschillende onderwerpen aan bod gekomen. Zo stond toegankelijkheid en het testen van je website hoog op het lijstje. 
 
@@ -170,3 +171,7 @@ Ik ben blij met hoe de sprint review is verlopen. Ik had voor de gemakkelijkheid
   * Wanneer nodig, omschrijf ze in je wiki 
 * Maak je eigen idee van de user stories, je hoeft niet te blijven hangen in de huidige interface.
 * Verdiep meer in clean code en pas de dry methode goed toe
+</details>
+
+# Samenvatting implementeren feedback vorige sprint
+# Feedback nieuwe sprint
